@@ -1,11 +1,18 @@
 // FLORÉO LOADING SCREEN
-window.addEventListener("load", function () {
-  const loader = document.getElementById("loader");
+const loader = document.getElementById("loader");
 
-  setTimeout(function () {
+function hideLoader() {
+  if (loader) {
     loader.classList.add("hide");
-  }, 700);
-});
+  }
+}
+
+// Hide after the page loads
+window.addEventListener("load", hideLoader);
+
+// Safety timer: hide after 2 seconds even if loading is delayed
+setTimeout(hideLoader, 2000);
+
 
 
 // MOBILE NAVIGATION
