@@ -414,3 +414,85 @@ footer h2 {
     transition: none !important;
   }
 }
+
+/* TEAM PINK SECTION */
+
+.team-section {
+  padding: 80px 10%;
+  background: #fff0f4;
+}
+
+.team-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.team-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  color: #34332f;
+}
+
+.team-heading h2 span {
+  color: #e83c72;
+}
+
+.team-heading p {
+  color: #77736e;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.team-card {
+  background: white;
+  padding: 28px 18px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #f4d5df;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.member-flower {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff0f4;
+  color: #e83c72;
+  font-size: 2rem;
+}
+
+.team-card h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.team-card p {
+  color: #547849;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 700px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
