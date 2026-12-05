@@ -1,261 +1,249 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FLORÉO encourages everyone to take part in creating a cleaner and greener planet.">
   <title>FLORÉO | We Bloom Together</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-  <!-- LOADING SCREEN -->
-  <div class="loader" id="loader">
-    <div class="loader-flower">✿</div>
-    <h1>FLORÉO</h1>
-    <p>Growing a greener tomorrow...</p>
-    <div class="loader-line"><span></span></div>
-  </div>
-  <!-- NAVIGATION -->
-  <header class="header">
-    <a href="#home" class="logo">FLORÉO<span>✿</span></a>
-
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      ☰
-    </button>
-
-    <nav class="nav" id="nav">
+<header>
+  <nav class="navbar">
+    <a href="#home" class="logo">Floréo.</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <div class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#advocacy">Our Advocacy</a>
-      <a href="#tips">Eco Tips</a>
-      <a href="#team">Our Team</a>
-      <a href="#take-action" class="nav-button">Take Action</a>
-    </nav>
-  </header>
+      <a href="#advocacy">Advocacy</a>
+      <a href="#channel">YouTube</a>
+      <a href="#action">Take Action</a>
+      <a href="#faq">FAQs</a>
+    </div>
+  </nav>
+</header>
 
-  <main>
-
-    <!-- HOME -->
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">A LITTLE CHANGE CAN GROW INTO SOMETHING BIG</p>
-        <h1>Let's make the world <span> bloom.</span></h1>
-        <p class="hero-description">
-          A cleaner planet begins with the choices we make today.
-          Together, we can nurture our environment and create a greener future.
-        </p>
-        <div class="hero-buttons">
-          <a href="#about" class="button primary-button">Discover FLORÉO</a>
-          <a href="#tips" class="button secondary-button">Explore Eco Tips</a>
-        </div>
-      </div>
-
-      <div class="hero-art" aria-label="Flower illustration">
-        <div class="flower-circle">
-          <span class="flower-symbol">✿</span>
-          <span class="flower-leaf leaf-one"></span>
-          <span class="flower-leaf leaf-two"></span>
-        </div>
-        <div class="floating-drop">✦</div>
-        <div class="floating-flower">✿</div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about-section" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">GET TO KNOW US</p>
-        <h2>What is <span>FLORÉO?</span></h2>
-      </div>
-
-      <div class="about-content">
-        <div class="about-mark">✿</div>
-        <div>
-          <p>
-            FLORÉO is an environmental awareness initiative that encourages
-            people to care for the planet through simple, meaningful actions.
-            Like a flower that grows with proper care, our environment needs
-            everyone's effort to flourish.
-          </p>
-          <p>
-            Through learning, recycling, and responsible everyday habits,
-            we hope to inspire a community that works together for a cleaner
-            and healthier world.
-          </p>
-        </div>
-      </div>
-
-      <div class="quote">
-        "Small actions, when done together, can create a beautiful change."
-      </div>
-    </section>
-
-    <!-- ADVOCACY -->
-    <section class="section advocacy-section" id="advocacy">
-      <div class="section-heading">
-        <p class="eyebrow">OUR PURPOSE</p>
-        <h2>Growing through <span>action.</span></h2>
-        <p>Three ways we can help our planet flourish.</p>
-      </div>
-
-      <div class="advocacy-grid">
-        <article class="advocacy-card pink-card">
-          <div class="card-icon">✿</div>
-          <h3>Reduce</h3>
-          <p>Use fewer disposable products and choose reusable alternatives whenever possible.</p>
-        </article>
-
-        <article class="advocacy-card blue-card">
-          <div class="card-icon">♧</div>
-          <h3>Reuse</h3>
-          <p>Give everyday materials another purpose instead of throwing them away.</p>
-        </article>
-
-        <article class="advocacy-card green-card">
-          <div class="card-icon">♻</div>
-          <h3>Recycle</h3>
-          <p>Sort recyclable materials properly and help reduce the amount of waste we produce.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ECO TIPS -->
-    <section class="section tips-section" id="tips">
-      <div class="section-heading">
-        <p class="eyebrow">A GREENER EVERYDAY</p>
-        <h2>Little habits, <span>big impact.</span></h2>
-        <p>Simple ways to care for the environment.</p>
-      </div>
-
-      <div class="tips-grid">
-        <article class="tip-card">
-          <span>01</span>
-          <h3>Bring a reusable bottle</h3>
-          <p>Reduce single-use plastic by carrying your own water bottle.</p>
-        </article>
-
-        <article class="tip-card">
-          <span>02</span>
-          <h3>Segregate your waste</h3>
-          <p>Separate biodegradable, recyclable, and residual waste properly.</p>
-        </article>
-
-        <article class="tip-card">
-          <span>03</span>
-          <h3>Save electricity</h3>
-          <p>Switch off lights and appliances when they are not in use.</p>
-        </article>
-
-        <article class="tip-card">
-          <span>04</span>
-          <h3>Reuse what you can</h3>
-          <p>Repurpose containers, paper, and other materials before discarding them.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE QUIZ -->
-    <section class="section quiz-section">
-      <div class="section-heading">
-        <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
-        <h2>Are you an <span>eco-expert?</span></h2>
-        <p>Choose the best answer to this quick environmental question.</p>
-      </div>
-
-      <div class="quiz-box">
-        <h3>Which of these is the best way to reduce plastic waste?</h3>
-        <div class="quiz-options">
-          <button class="quiz-option" data-answer="wrong">Throw plastic anywhere</button>
-          <button class="quiz-option" data-answer="correct">Use reusable bags and bottles</button>
-          <button class="quiz-option" data-answer="wrong">Burn plastic waste</button>
-        </div>
-        <p id="quiz-result" class="quiz-result" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <!-- TAKE ACTION -->
-    <section class="take-action" id="take-action">
-      <p class="eyebrow">BE PART OF THE CHANGE</p>
-      <h2>Let's bloom together.</h2>
+<main>
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">ROOTED IN NATURE, GROWING TOGETHER</p>
+      <h1>Floréo</h1>
+      <h2>We Bloom Together for a Cleaner Planet.</h2>
       <p>
-        Every small action matters. Start with one good habit today
-        and inspire others to do the same.
+        Every small action creates an opportunity
+        for change. Let's grow a greener and cleaner
+        future together.
       </p>
-      <a href="#team" class="button light-button">Meet the Team Behind FLORÉO</a>
-    </section>
+      <a href="#about" class="btn">Discover Floréo</a>
+    </div>
+    <div class="flower-decoration">✿</div>
+  </section>
 
-    <!-- TEAM PINK -->
-    <section class="section team-section" id="team">
-      <div class="section-heading">
-        <p class="eyebrow">THE PEOPLE BEHIND THE BLOOM</p>
-        <h2>Meet <span>Team Pink.</span></h2>
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="eyebrow">GET TO KNOW US</p>
+    <h2>Where Nature Meets Purpose</h2>
+    <p class="description">
+      FLORÉO is an environmental awareness brand
+      that encourages individuals, especially young
+      people, to care for the environment through
+      simple and meaningful everyday actions.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <span>🌱</span>
+        <h3>Our Mission</h3>
         <p>
-          Seven members, one shared purpose: creating a cleaner,
-          greener, and more sustainable environment.
+          To inspire people to practice sustainable
+          habits and become responsible stewards
+          of the environment.
         </p>
       </div>
 
-      <div class="team-grid">
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Gamboa, Sabina Bianca A.</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Libunao, Chinnie Jade L.</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Gascon, Rence Jeicobe</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Santos, Arveelyn V.</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Mangalonzo, Franz Tricia</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Pablo, Florian</h3>
-          <p>Team Pink</p>
-        </article>
-
-        <article class="team-card">
-          <div class="member-flower">✿</div>
-          <h3>Daud, Jalany</h3>
-          <p>Team Pink</p>
-        </article>
+      <div class="card">
+        <span>🌸</span>
+        <h3>Our Vision</h3>
+        <p>
+          To create a community that values nature
+          and works together toward a cleaner
+          and healthier planet.
+        </p>
       </div>
-    </section>
 
-  </main>
+      <div class="card">
+        <span>💧</span>
+        <h3>Our Values</h3>
+        <p>
+          Responsibility, unity, sustainability,
+          creativity, and respect for nature.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVOCACY -->
+  <section class="section pink-section" id="advocacy">
+    <p class="eyebrow">OUR ADVOCACY</p>
+    <h2>Small Steps, Greener Tomorrow</h2>
+    <p class="description">
+      Protecting the environment does not always
+      require grand gestures. Simple habits can
+      make a meaningful difference.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <span>♻️</span>
+        <h3>Reduce and Reuse</h3>
+        <p>Minimize waste and choose reusable materials.</p>
+      </div>
+
+      <div class="card">
+        <span>🌳</span>
+        <h3>Protect Nature</h3>
+        <p>Care for plants, trees, and natural habitats.</p>
+      </div>
+
+      <div class="card">
+        <span>🚰</span>
+        <h3>Conserve Resources</h3>
+        <p>Save water and electricity whenever possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section class="section" id="channel">
+    <p class="eyebrow">WATCH AND LEARN</p>
+    <h2>Explore the World of FLORÉO</h2>
+    <p class="description">
+      Our YouTube channel shares educational and
+      engaging content about environmental awareness,
+      sustainability, and everyday eco-friendly habits.
+    </p>
+
+    <div class="video-card">
+      <div class="video-icon">▶</div>
+      <h3>Welcome to FLORÉO!</h3>
+      <p>Discover simple ways to make our planet bloom.</p>
+      <a href="#" class="btn">Visit Our YouTube</a>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Eco-friendly Living</h3>
+        <p>Simple sustainable habits for everyday life.</p>
+      </div>
+
+      <div class="card">
+        <h3>Waste Less</h3>
+        <p>Creative ways to reduce and reuse materials.</p>
+      </div>
+
+      <div class="card">
+        <h3>Green Community</h3>
+        <p>Activities that encourage environmental care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAROUSEL -->
+  <section class="section blue-section">
+    <p class="eyebrow">A LITTLE REMINDER</p>
+    <h2>Let Nature Inspire You</h2>
+
+    <div class="carousel">
+      <div id="slideIcon">🌿</div>
+      <h3 id="slideTitle">Bring a reusable bottle</h3>
+      <p id="slideText">
+        Reduce single-use plastic by bringing
+        your own water bottle.
+      </p>
+
+      <div class="carousel-buttons">
+        <button id="prev">❮</button>
+        <span id="slideCount">1 / 4</span>
+        <button id="next">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAKE ACTION -->
+  <section class="section" id="action">
+    <p class="eyebrow">YOUR TURN TO BLOOM</p>
+    <h2>Take the Green Challenge</h2>
+    <p class="description">
+      Check the activities you have completed
+      and track your progress!
+    </p>
+
+    <div class="checklist">
+      <h3 id="progressLabel">0 of 5 completed</h3>
+
+      <div class="progress-track">
+        <div id="progressFill"></div>
+      </div>
+
+      <label><input type="checkbox" class="task"> Bring a reusable bottle.</label>
+      <label><input type="checkbox" class="task"> Use a reusable shopping bag.</label>
+      <label><input type="checkbox" class="task"> Save water and electricity.</label>
+      <label><input type="checkbox" class="task"> Dispose of waste properly.</label>
+      <label><input type="checkbox" class="task"> Share an environmental tip.</label>
+
+      <p id="progressMessage">Every little action matters!</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section pink-section" id="faq">
+    <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+    <h2>Curious About FLORÉO?</h2>
+
+    <div class="faq-item">
+      <button class="faq-question">What is FLORÉO?</button>
+      <div class="faq-answer">
+        FLORÉO is an environmental awareness brand
+        that promotes sustainability and care for nature.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Who is our target audience?</button>
+      <div class="faq-answer">
+        Our primary audience is students and young
+        individuals interested in environmental protection.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What is our main goal?</button>
+      <div class="faq-answer">
+        Our goal is to encourage simple actions that
+        contribute to a cleaner and healthier planet.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Why should we protect nature?</button>
+      <div class="faq-answer">
+        Nature provides essential resources and supports
+        life. Protecting it helps future generations.
+      </div>
+    </div>
+  </section>
 
   <!-- FOOTER -->
-  <footer class="footer">
-    <a href="#home" class="logo footer-logo">FLORÉO<span>✿</span></a>
+  <footer>
+    <h2>Floréo.</h2>
     <p>We Bloom Together for a Cleaner Planet.</p>
-    <p class="copyright">© 2026 FLORÉO | Team Pink</p>
+    <p>© 2026 FLORÉO | Environmental Awareness Project</p>
   </footer>
+</main>
 
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
-You sent
-
+                                                                            
+                                                                                                                                                                             
