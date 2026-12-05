@@ -1,20 +1,3 @@
-// FLORÉO LOADING SCREEN
-const loader = document.getElementById("loader");
-
-function hideLoader() {
-  if (loader) {
-    loader.classList.add("hide");
-  }
-}
-
-// Hide after the page loads
-window.addEventListener("load", hideLoader);
-
-// Safety timer: hide after 2 seconds even if loading is delayed
-setTimeout(hideLoader, 2000);
-
-
-
 // MOBILE NAVIGATION
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
