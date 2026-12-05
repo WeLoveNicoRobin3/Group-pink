@@ -1,113 +1,64 @@
-// 1. MOBILE NAVIGATION
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+// FLORÉO LOADING SCREEN
+window.addEventListener("load", function () {
+  const loader = document.getElementById("loader");
 
-menuBtn.addEventListener("click", function() {
-  navLinks.classList.toggle("active");
+  setTimeout(function () {
+    loader.classList.add("hide");
+  }, 700);
 });
 
-navLinks.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", function() {
-    navLinks.classList.remove("active");
+
+// MOBILE NAVIGATION
+const menuToggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", function () {
+  nav.classList.toggle("active");
+
+  const isOpen = nav.classList.contains("active");
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
+
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+
+// CLOSE MOBILE MENU AFTER CLICKING A LINK
+const navLinks = document.querySelectorAll(".nav a");
+
+navLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    nav.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+    menuToggle.textContent = "☰";
   });
 });
 
 
-// 2. FAQ COLLAPSE
-const questions = document.querySelectorAll(".faq-question");
+// ENVIRONMENTAL QUIZ
+const quizOptions = document.querySelectorAll(".quiz-option");
+const quizResult = document.getElementById("quiz-result");
 
-questions.forEach(question => {
-  question.addEventListener("click", function() {
-    const answer = this.nextElementSibling;
-    answer.classList.toggle("show");
-  });
-});
+quizOptions.forEach(function (option) {
+  option.addEventListener("click", function () {
+    const answer = option.dataset.answer;
 
-
-// 3. CONTENT CAROUSEL
-const slides = [
-  {
-    icon: "🌿",
-    title: "Bring a reusable bottle",
-    text: "Reduce single-use plastic by bringing your own water bottle."
-  },
-  {
-    icon: "🌸",
-    title: "Grow more plants",
-    text: "Plants help support biodiversity and make our surroundings greener."
-  },
-  {
-    icon: "💧",
-    title: "Save water",
-    text: "Use water responsibly and avoid unnecessary waste."
-  },
-  {
-    icon: "♻️",
-    title: "Practice recycling",
-    text: "Reuse materials and sort waste properly whenever possible."
-  }
-];
-
-let currentSlide = 0;
-
-function showSlide() {
-  document.getElementById("slideIcon").textContent =
-    slides[currentSlide].icon;
-
-  document.getElementById("slideTitle").textContent =
-    slides[currentSlide].title;
-
-  document.getElementById("slideText").textContent =
-    slides[currentSlide].text;
-
-  document.getElementById("slideCount").textContent =
-    (currentSlide + 1) + " / " + slides.length;
-}
-
-document.getElementById("next").addEventListener("click", function() {
-  currentSlide = (currentSlide + 1) % slides.length;
-  showSlide();
-});
-
-document.getElementById("prev").addEventListener("click", function() {
-  currentSlide =
-    (currentSlide - 1 + slides.length) % slides.length;
-  showSlide();
-});
-
-
-// 4. ENVIRONMENTAL PROGRESS TRACKER
-const tasks = document.querySelectorAll(".task");
-
-function updateProgress() {
-  let completed = 0;
-
-  tasks.forEach(task => {
-    if (task.checked) {
-      completed++;
+    if (answer === "correct") {
+      quizResult.textContent = "Correct! Reusable products help reduce plastic waste.";
+      quizResult.style.color = "#547849";
+    } else {
+      quizResult.textContent = "Not quite! Try choosing a reusable alternative.";
+      quizResult.style.color = "#e83c72";
     }
+
+    // Prevent repeated answers after choosing
+    quizOptions.forEach(function (button) {
+      button.disabled = true;
+    });
   });
-
-  const percentage = (completed / tasks.length) * 100;
-
-  document.getElementById("progressFill").style.width =
-    percentage + "%";
-
-  document.getElementById("progressLabel").textContent =
-    completed + " of " + tasks.length + " completed";
-
-  if (completed === tasks.length) {
-    document.getElementById("progressMessage").textContent =
-      "Amazing! You've completed every challenge!";
-  } else if (completed === 0) {
-    document.getElementById("progressMessage").textContent =
-      "Every little action matters!";
-  } else {
-    document.getElementById("progressMessage").textContent =
-      "Great progress! Keep making a difference.";
-  }
-}
-
-tasks.forEach(task => {
-  task.addEventListener("change", updateProgress);
 });
